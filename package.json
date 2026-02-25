@@ -1,0 +1,33 @@
+{
+  "name": "localhost",
+  "version": "1.0.0",
+  "description": "atividade 01_reajuste salarial",
+  "keywords": [
+    
+    "http",
+    "express",
+    "node",
+    "PPI"
+  ],
+  "homepage": "https://github.com/PedroHLS05/atividade-01_reajuste-salarial#readme",
+  "bugs": {
+    "url": "https://github.com/PedroHLS05/atividade-01_reajuste-salarial/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PedroHLS05/atividade-01_reajuste-salarial.git"
+  },
+  "license": "ISC",
+  "author": "Pedro Lopes",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {},
+  "typy": "module"
+}
