@@ -59,7 +59,6 @@ server.get("/", (req, res) => {
 });
 
 server.get("/resultado", (req, res) => {
-  const { idade, sexo, salario_base, anoContratacao, matricula } = req.query;
 
   const idadeNum = Number(idade);
   const salarioNum = Number(salario_base);
